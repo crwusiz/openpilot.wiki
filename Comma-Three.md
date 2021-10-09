@@ -17,3 +17,7 @@
 
 comma three usb to serial driver ( ft230x basic uart )
 https://ftdichip.com/drivers/vcp-drivers/
+
+serial connect using putty serial connect
+( devmgmt -> use serial port xx ) / baud : 115200
+( id : comma / pw : comma )
