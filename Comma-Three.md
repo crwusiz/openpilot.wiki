@@ -21,3 +21,9 @@ https://ftdichip.com/drivers/vcp-drivers/
 serial connect using putty serial connect
 ( devmgmt -> use serial port xx ) / baud : 115200
 ( id : comma / pw : comma )
+
+
+COMMA 3X
+![](https://i.imgur.com/fUMw4SM.png)
+
+![](https://i.imgur.com/6zUeBib.png)
