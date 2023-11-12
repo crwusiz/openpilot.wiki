@@ -9,9 +9,9 @@ Dragonpilot Release3 : https://github.com/dragonpilot-community/dragonpilot/rele
 
 Sunnyhaibin dev-c3 : https://github.com/sunnyhaibin/sunnypilot/dev-c3 -> https://jmtechn.com/sp_c3
 
-OPKR C3 : https://github.com/openpilotkr/openpilot/OPKR -> https://jmtechn.com/opkr_c3
+opkr C3 : https://github.com/openpilotkr/openpilot/OPKR -> https://jmtechn.com/opkr_c3
 
-NEOKII C3 (neokii fork) : https://github.com/jmtechn-as/openpilot/hkg_master -> https://jmtechn.com/neokii_c3
+neokii C3 (neokii fork) : https://github.com/jmtechn-as/openpilot/hkg_master -> https://jmtechn.com/neokii_c3
 
 apilot C3 : https://github.com/ajouatom/openpilot/c3-master -> https://jmtechn.com/ap_c3
 
@@ -24,9 +24,9 @@ Comma Release2 : https://github.com/commaai/openpilot/release2 -> https://jmtech
 
 Dragopilot Release2 : https://github.com/dragonpilot-community/dragonpilot/release2 -> https://jmtechn.com/dp_c2
 
-OPKR C2 : https://github.com/openpilotkr/openpilot/OPKR_C2 -> https://jmtechn.com/opkr_c2
+opkr C2 : https://github.com/openpilotkr/openpilot/OPKR_C2 -> https://jmtechn.com/opkr_c2
 
-NEOKII C2 (neokii fork) : https://github.com/jmtechn-as/openpilot/neokii_c2 -> https://jmtechn.com/neokii_c2
+neokii C2 (neokii fork) : https://github.com/jmtechn-as/openpilot/neokii_c2 -> https://jmtechn.com/neokii_c2
 
 apilot C2 : https://github.com/ajouatom/openpilot/c2-master -> https://jmtechn.com/ap_c2
 
