@@ -34,7 +34,7 @@ crwusiz master089 : https://github.com/crwusiz/openpilot/master089 -> https://jm
 
 crwusiz master0814 : https://github.com/crwusiz/openpilot/master0814_eon_final -> https://jmtechn.com/master0814
 
-Bolt C2 (jc01rho fork) : https://github.com/jmtechn-as/openpilot/bolt_c2 -> https://jmtechn.com/bolt_c2
+Bolt C2 (ds5ajd) : https://github.com/ds5ajd/openpilot/0814 -> https://jmtechn.com/bolt_c2
 
 Nexo C2 (gomtings fork) : https://github.com/jmtechn-as/openpilot/nexo_c2 -> https://jmtechn.com/nexo_c2
 
