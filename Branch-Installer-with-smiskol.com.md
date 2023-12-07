@@ -17,6 +17,7 @@ apilot C3 : https://github.com/ajouatom/openpilot/c3-master -> https://jmtechn.c
 
 crwusiz master096_pre : https://github.com/crwusiz/openpilot/master096_pre ->  https://jmtechn.com/master096
 
+bolt c3 : https://smiskol.com/fork/jc01rho-openpilot-BoltEV2019-KoKr/develop -> https://tiny.one/boltpilot-develop ,https://jmtechn.com/bolt_c3
 
 # NEOS (C2)
 
