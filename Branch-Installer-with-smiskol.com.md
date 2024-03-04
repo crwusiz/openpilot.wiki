@@ -39,3 +39,25 @@ Nexo C2 (gomtings fork) : https://github.com/jmtechn-as/openpilot/nexo_c2 -> htt
 
 Durango Genesis DH : https://github.com/moncler0578/openpilot/GENESIS -> https://jmtechn.com/dh
 
+
+
+***
+
+c2 openpilot installer script
+
+#!/usr/bin/bash
+rm -fr /data/openpilot ;
+cd /data/ &&
+
+git clone https://github.com/"$1"/"$2" -b "$3" --single-branch --depth=1 openpilot &&
+
+touch /data/data/com.termux/files/continue.sh &&
+echo "#!/usr/bin/bash" >> /data/data/com.termux/files/continue.sh &&
+echo "cd /data/openpilot" >> /data/data/com.termux/files/continue.sh &&
+echo "exec ./launch_openpilot.sh" >> /data/data/com.termux/files/continue.sh &&
+
+chmod u+x /data/data/com.termux/files/continue.sh &&
+reboot
+
+***
+script.sh username repository branch_name
