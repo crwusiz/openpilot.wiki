@@ -19,6 +19,8 @@ crwusiz default branch : https://github.com/crwusiz/openpilot/ ->  https://jmtec
 
 bolt c3 : https://github.com/jc01rho-openpilot-BoltEV2019-KoKr/boltpilot/tree/develop -> https://tiny.one/boltpilot-develop ,https://jmtechn.com/bolt_c3
 
+kenny bolt c3 : https://github.com/ktaejung01/openpilot/tree/1508 -> https://jmtechn.com/kenny_c3
+
 # NEOS (C2)
 
 Comma Release2 : https://github.com/commaai/openpilot/release2 -> https://jmtechn.com/c2
@@ -29,9 +31,9 @@ opkr C2 : https://github.com/openpilotkr/openpilot/OPKR_C2 -> https://jmtechn.co
 
 neokii C2 (neokii fork) : https://github.com/jmtechn-as/openpilot/neokii_c2 -> https://jmtechn.com/neokii_c2
 
-crwusiz master089 : https://github.com/crwusiz/openpilot/master089 -> https://jmtechn.com/master089
+crwusiz master089 : https://github.com/crwusiz/openpilot/master089_c2 -> https://jmtechn.com/089_c2
 
-crwusiz master0814 : https://github.com/crwusiz/openpilot/master0814_eon_final -> https://jmtechn.com/cr_c2
+crwusiz master0814 : https://github.com/crwusiz/openpilot/master0814_c2 -> https://jmtechn.com/089_c2
 
 Bolt C2 (ds5ajd) : https://github.com/ds5ajd/openpilot/0814 -> https://jmtechn.com/bolt_c2
 
