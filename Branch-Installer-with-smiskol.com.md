@@ -50,8 +50,11 @@ cd /data/data/ai.comma.plus.neossetup
 
 wget https://jmtechn.com/installer (install dp r2)
 
-tmux a
+tmux a (view download progress)
 
+( ` -> d ) ( tmux windows deattach )
+
+reboot
 
 ***
 
