@@ -37,6 +37,8 @@ crwusiz master0814 : https://github.com/crwusiz/openpilot/master0814_c2 -> https
 
 Bolt C2 (ds5ajd) : https://github.com/ds5ajd/openpilot/0814 -> https://jmtechn.com/bolt_c2
 
+kenny bolt c2 : https://github.com/ktaejung01/openpilot/tree/1508 -> https://jmtechn.com/kenny_c2
+
 Nexo C2 (gomtings fork) : https://github.com/jmtechn-as/openpilot/nexo_c2 -> https://jmtechn.com/nexo_c2
 
 Durango Genesis DH : https://github.com/moncler0578/openpilot/GENESIS -> https://jmtechn.com/dh
