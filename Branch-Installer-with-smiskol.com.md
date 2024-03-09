@@ -42,6 +42,15 @@ Nexo C2 (gomtings fork) : https://github.com/jmtechn-as/openpilot/nexo_c2 -> htt
 Durango Genesis DH : https://github.com/moncler0578/openpilot/GENESIS -> https://jmtechn.com/dh
 
 
+***
+
+c2 neossetup ssh
+
+cd /data/data/ai.comma.plus.neossetup
+wget https://jmtechn.com/installer (install dp r2)
+
+tmux a
+
 
 ***
 
