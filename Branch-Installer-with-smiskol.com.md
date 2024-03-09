@@ -47,6 +47,7 @@ Durango Genesis DH : https://github.com/moncler0578/openpilot/GENESIS -> https:/
 c2 neossetup ssh
 
 cd /data/data/ai.comma.plus.neossetup
+
 wget https://jmtechn.com/installer (install dp r2)
 
 tmux a
