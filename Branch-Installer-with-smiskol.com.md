@@ -51,7 +51,7 @@ reboot
 ***
 
 c2 openpilot installer script
- -> script.sh username repository branch_name
+ -> script.sh <github_username> <repository_name> <branch_name>
 
 #!/usr/bin/bash
 rm -fr /data/openpilot ;
