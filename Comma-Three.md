@@ -14,6 +14,8 @@
 
 ![](https://i.imgur.com/Zdf2NQ6.jpg)
 
+![logicboard_1680x1260](https://github.com/crwusiz/openpilot/assets/43285072/240e17ba-0fe1-4ee5-bbde-de100b2c2d26)
+
 
 comma three usb to serial driver ( ft230x basic uart )
 https://ftdichip.com/drivers/vcp-drivers/
@@ -28,4 +30,3 @@ COMMA 3X
 
 ![](https://i.imgur.com/6zUeBib.png)
 
-![logicboard_1680x1260](https://github.com/crwusiz/openpilot/assets/43285072/240e17ba-0fe1-4ee5-bbde-de100b2c2d26)
