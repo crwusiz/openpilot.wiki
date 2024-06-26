@@ -24,9 +24,16 @@ serial connect using putty serial connect
 ( devmgmt -> use serial port xx ) / baud : 115200
 ( id : comma / pw : comma )
 
+Comma3 or 3x som
+
+![845_som_1](https://github.com/crwusiz/openpilot/assets/43285072/d3395d8a-e1c2-4c3c-b51f-f81ca665666f)
+![845_som_2](https://github.com/crwusiz/openpilot/assets/43285072/d7e23072-5f0b-421b-bf11-17a338d6d944)
+
 
 COMMA 3X
 ![](https://i.imgur.com/fUMw4SM.png)
 
 ![](https://i.imgur.com/6zUeBib.png)
 
+![3X_IN_SIDE_BOX](https://github.com/crwusiz/openpilot/assets/43285072/8b1e56c7-22f7-483d-9250-3b947bab6cc5)
+![3X_OUT_SIDE_BOX](https://github.com/crwusiz/openpilot/assets/43285072/b14652e0-08cb-4baa-b79b-da61b5388295)
