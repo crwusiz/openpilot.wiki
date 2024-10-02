@@ -31,9 +31,7 @@ Comma3 or 3x som
 
 
 COMMA 3X
-![](https://i.imgur.com/fUMw4SM.png)
 
-![](https://i.imgur.com/6zUeBib.png)
+![C3X-2](https://github.com/user-attachments/assets/576d4478-643a-43ff-8c25-1f0018f6ecd7)
+![c3x-1](https://github.com/user-attachments/assets/71ae4963-8908-4e34-8488-3a5e288bd8b2)
 
-![3X_IN_SIDE_BOX](https://github.com/crwusiz/openpilot/assets/43285072/8b1e56c7-22f7-483d-9250-3b947bab6cc5)
-![3X_OUT_SIDE_BOX](https://github.com/crwusiz/openpilot/assets/43285072/b14652e0-08cb-4baa-b79b-da61b5388295)
