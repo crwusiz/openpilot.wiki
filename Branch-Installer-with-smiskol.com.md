@@ -11,7 +11,7 @@ Sunnyhaibin dev-c3 : https://github.com/sunnyhaibin/sunnypilot/tree/dev-c3 -> ht
 
 neokii C3 (neokii fork) : https://github.com/jmtechn-as/openpilot/tree/hkg_master -> https://jmtechn.com/neokii_c3
 
-carrot C3 : https://github.com/ajouatom/openpilot/tree/carrot-master -> https://jmtechn.com/carrot_c3
+carrot C3 : https://github.com/ajouatom/openpilot/tree/carrot2_v7 -> https://jmtechn.com/carrot_c3
 
 crwusiz default branch : https://github.com/crwusiz/openpilot/ ->  https://jmtechn.com/op_cr
 
