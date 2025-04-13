@@ -15,7 +15,7 @@ carrot C3 : https://github.com/ajouatom/openpilot/tree/carrot-master -> https://
 
 crwusiz default branch : https://github.com/crwusiz/openpilot/ ->  https://jmtechn.com/op_cr
 
-bolt c3 : https://github.com/jc01rho-openpilot-BoltEV2019-KoKr/boltpilot/tree/develop -> https://tiny.one/boltpilot-develop ,https://jmtechn.com/bolt_c3
+bolt c3 : https://github.com/jc01rho-openpilot-BoltEV2019-KoKr/boltpilot/tree/FrogPilot_boltpilot -> https://jmtechn.com/bolt_c3
 
 # NEOS (C2)
 
